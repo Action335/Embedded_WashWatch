@@ -1,0 +1,9 @@
+{
+  "name": "ww_proto",
+  "version": "0.1.0",
+  "frameworks": "*",
+  "platforms": "*",
+  "dependencies": {
+    "bblanchon/ArduinoJson": "^7.2.1"
+  }
+}
